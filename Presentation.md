@@ -14,12 +14,14 @@ Available version :
     - `7.1-fpm`
     - `7.2-fpm`
     - `7.3-fpm`
+    - `7.4-fpm`
     - `7.0-fpm-alpine`
     - `7.1-fpm-alpine`
     - `7.2-fpm-alpine`
     - `7.3-fpm-alpine`
+    - `7.4-fpm-alpine`
 
-The version is configured in `.env` file. Default: `7.3-fpm`.
+The version is configured in `.env` file. Default: `7.4-fpm`.
 
 - Database
 
